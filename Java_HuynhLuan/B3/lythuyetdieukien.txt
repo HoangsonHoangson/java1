@@ -1,0 +1,46 @@
+dieu kien la nhung bieu thuc hoac nhung menh de, gia tri kieu logic (true - false)
+1. Mot dieu kien
+if( dieu kien ){
+
+}
+Ghi nho: neu khoi code cua if ma chi co mot lenh, thi co the don gian di dau ngoac nhon. 
+         Phan cach giua cac lenh dung dau cham phay
+Dieu hay mac phai (Sai)
+if(dieu kien);
+2. Hai dieu kien
+if( dieu kien ){
+
+}
+else{
+
+}
+
+3. Ba dieu kien
+if(DK1){
+
+}
+else if(DK2){
+
+}
+else{
+
+}
+
+4. Bon dieu kien tro len
+3. Ba dieu kien
+if(DK1){
+
+}
+else if(DK2){
+
+}
+else if(DK3){
+
+}
+else{
+
+}
+
+
+
+
